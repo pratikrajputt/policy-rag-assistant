@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+ollama
+tqdm
+pypdf
+sentence-transformers
